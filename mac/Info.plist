@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>com.owen.audiometer.sender</string>
+<key>CFBundleName</key><string>Audiometer</string>
+<key>CFBundleExecutable</key><string>Audiometer</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>Audiometer.icns</string>
+<key>CFBundleVersion</key><string>31</string>
+<key>CFBundleShortVersionString</key><string>3.1</string>
+<key>LSMinimumSystemVersion</key><string>14.2</string>
+<key>LSUIElement</key><true/>
+<key>LSMultipleInstancesProhibited</key><true/>
+<key>NSAudioCaptureUsageDescription</key><string>分析 Mac 播放的系统音频，向你的树莓派发送实时电平、响度及频谱。音频仅在本机处理，不保存录音。</string>
+</dict></plist>

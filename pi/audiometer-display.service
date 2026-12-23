@@ -1,0 +1,27 @@
+[Unit]
+Description=Audiometer display v6.1
+DefaultDependencies=no
+After=systemd-remount-fs.service systemd-udevd.service
+Conflicts=shutdown.target
+Before=shutdown.target
+StartLimitIntervalSec=100
+StartLimitBurst=65
+
+[Service]
+User=@METER_USER@
+SupplementaryGroups=video render input dialout
+Environment=SDL_VIDEODRIVER=kmsdrm
+Environment=SDL_AUDIODRIVER=dummy
+EnvironmentFile=-/etc/default/audiometer-display
+RuntimeDirectory=audiometer
+RuntimeDirectoryPreserve=restart
+StateDirectory=audiometer
+ExecStart=/usr/local/bin/audiometer-display
+Restart=on-failure
+RestartSec=750ms
+TimeoutStopSec=4
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

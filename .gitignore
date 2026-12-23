@@ -1,0 +1,17 @@
+.DS_Store
+._*
+.env
+.env.*
+*.local
+*.log
+*.bmp
+*.zip
+*.dSYM/
+__pycache__/
+mac/build/
+pi/meter
+pi/ui*.png
+pi/last-backup.txt
+pi/boot-before-*.txt
+/*-[0-9]*.txt
+/Screen-*.png
